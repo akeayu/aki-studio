@@ -7,6 +7,7 @@ on:
   pull_request:
     branches:
       - main
+      - feat/a3-local-android-mvp
   workflow_dispatch:
     inputs:
       source_ref:
